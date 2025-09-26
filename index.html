@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Demo Page</title>
+  <style>
+    /* ==== Base Desktop Styles ==== */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      background: #444;
+    }
+
+    nav ul li {
+      margin: 0;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 15px 25px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      background: #555;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .column {
+      flex: 1;
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    img.responsive-img {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      display: block;
+      margin: 20px auto;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* ==== Media Query: Tablet & Mobile (≤768px) ==== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      nav ul {
+        flex-direction: column;  /* Stack nav vertically */
+        align-items: center;
+      }
+
+      nav ul li a {
+        padding: 10px;
+      }
+
+      .container {
+        flex-direction: column;  /* Stack columns vertically */
+        padding: 10px;
+      }
+
+      .column {
+        padding: 15px;
+      }
+    }
+
+    /* ==== Extra Small Screens (≤480px) ==== */
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      body {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Responsive Website</h1>
+    <p>Resize the browser to see the layout adapt</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="container">
+    <div class="column">
+      <h2>Column One</h2>
+      <p>
+        This is some text for column one. On smaller screens, the columns will
+        stack vertically and fonts will scale down for better readability.
+      </p>
+    </div>
+    <div class="column">
+      <h2>Column Two</h2>
+      <p>
+        Flexbox makes it easy to switch from a side-by-side layout to a
+        stacked layout using CSS media queries.
+      </p>
+    </div>
+  </section>
+
+  <img src="https://picsum.photos/800/400" alt="Sample" class="responsive-img">
+
+  <footer>
+    &copy; 2025 My Responsive Website
+  </footer>
+
+</body>
+</html>
